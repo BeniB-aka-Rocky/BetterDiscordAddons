@@ -32,15 +32,25 @@ Ein Plugin für [BetterDiscord](https://betterdiscord.app), mit dem du unter dei
 
 **So sieht deine Aktivität aus:**
 
-![Aktivität im Profil](screenshots/aktivitaet.png)
+![Aktivität im Profil](screenshots/Statusschmiede%20Aktivitet%C3%A4n.png)
 
-**Amboss-Icon in der Chat-Leiste:**
-
-![Icon in der Chat-Leiste](screenshots/chat-icon.png)
+![Statusschmiede](screenshots/Statusschmiede.png)
 
 **Einstellungen:**
 
-![Einstellungen](screenshots/einstellungen.png)
+<details>
+<summary>📂 Alle Einstellungen anzeigen (7 Bilder)</summary>
+<br>
+
+<img src="screenshots/Statusschmiede%20Settings1.png" width="49%">
+<img src="screenshots/Statusschmiede%20Settings2.png" width="49%">
+<img src="screenshots/Statusschmiede%20Settings3.png" width="49%">
+<img src="screenshots/Statusschmiede%20Settings4.png" width="49%">
+<img src="screenshots/Statusschmiede%20Settings5.png" width="49%">
+<img src="screenshots/Statusschmiede%20Settings6.png" width="49%">
+<img src="screenshots/Statusschmiede%20Settings7.png" width="49%">
+
+</details>
 
 ---
 
