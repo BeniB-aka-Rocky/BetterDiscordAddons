@@ -1,7 +1,7 @@
 # ⚒ Titelschmiede
 
 [![Download](https://img.shields.io/badge/Download-Plugin-23a55a?style=for-the-badge&logo=github)](https://github.com/BeniB-aka-Rocky/BetterDiscordAddons/raw/main/Plugins/Titelschmiede/Titelschmiede.plugin.js)
-[![Version](https://img.shields.io/badge/Version-1.3.1-5865f2?style=for-the-badge)](https://github.com/BeniB-aka-Rocky/BetterDiscordAddons/tree/main/Plugins/Titelschmiede)
+[![Version](https://img.shields.io/badge/Version-1.4.0-5865f2?style=for-the-badge)](https://github.com/BeniB-aka-Rocky/BetterDiscordAddons/tree/main/Plugins/Titelschmiede)
 [![BetterDiscord](https://img.shields.io/badge/BetterDiscord-Plugin-3a71c1?style=for-the-badge&logo=discord&logoColor=white)](https://betterdiscord.app)
 [![Sprache](https://img.shields.io/badge/Sprache-Deutsch-ffcc00?style=for-the-badge)](#)
 [![Stars](https://img.shields.io/github/stars/BeniB-aka-Rocky/BetterDiscordAddons?style=for-the-badge&color=eb459e)](https://github.com/BeniB-aka-Rocky/BetterDiscordAddons/stargazers)
@@ -36,14 +36,18 @@ Getestet mit dem Theme **BasicBackground**. Andere Themes mit Schriftzug in der 
 
 ## 📸 Screenshots
 
+![Titelschmiede](screenshots/Titelschmiede.png)
+
 **Vorher (Theme-Schriftzug) und nachher (dein eigener Text):**
 
-![Vorher](screenshots/vorher.png)
-![Nachher](screenshots/nachher.png)
+![Vorher](screenshots/Titelschmiede%20Vorgher.png)
+![Nachher](screenshots/Titelschmiede%20nachher.png)
 
-**Einstellungen mit Farbauswahl und Schriftarten:**
+**Einstellungen:**
 
-![Einstellungen](screenshots/einstellungen.png)
+<img src="screenshots/Titelschmiede%20Settings.png" width="32%">
+<img src="screenshots/Titelschmiede%20Settings%20Schrift.png" width="32%">
+<img src="screenshots/Titelschmiede%20Settings%20Farbe.png" width="32%">
 
 ---
 
