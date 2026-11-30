@@ -38,10 +38,6 @@ Ein Plugin für [BetterDiscord](https://betterdiscord.app), mit dem du unter dei
 
 **Einstellungen:**
 
-<details>
-<summary>📂 Alle Einstellungen anzeigen (7 Bilder)</summary>
-<br>
-
 <img src="screenshots/Statusschmiede%20Settings1.png" width="49%">
 <img src="screenshots/Statusschmiede%20Settings2.png" width="49%">
 <img src="screenshots/Statusschmiede%20Settings3.png" width="49%">
@@ -49,8 +45,6 @@ Ein Plugin für [BetterDiscord](https://betterdiscord.app), mit dem du unter dei
 <img src="screenshots/Statusschmiede%20Settings5.png" width="49%">
 <img src="screenshots/Statusschmiede%20Settings6.png" width="49%">
 <img src="screenshots/Statusschmiede%20Settings7.png" width="49%">
-
-</details>
 
 ---
 
